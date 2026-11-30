@@ -153,8 +153,6 @@ use the medium method and inputs slightly over use radix.
 
 ## Contributions
 
-*(Edit this section so it describes what each of you really did.)*
-
 - **mitavare:** argument parsing and error handling, Makefile, the small /
   complex / adaptive strategies, the `--bench` mode, testing, debugging and this README.
 - **dboryey:** project structure and header, the 11 operations, data and stack
