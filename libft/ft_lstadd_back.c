@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 12:51:20 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/13 18:37:34 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:49:11 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

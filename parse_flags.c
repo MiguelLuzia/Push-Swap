@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse_flags.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:12:12 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/24 17:36:21 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:52:28 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

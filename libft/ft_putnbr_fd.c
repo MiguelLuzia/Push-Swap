@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putnbr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 13:00:50 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/05 13:48:49 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:50:05 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

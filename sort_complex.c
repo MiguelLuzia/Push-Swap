@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_complex.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 18:15:09 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/26 18:01:53 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:52:48 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

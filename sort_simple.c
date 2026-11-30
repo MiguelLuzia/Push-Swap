@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_simple.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 18:15:11 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/26 10:42:54 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:52:59 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 13:36:17 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/05 14:30:15 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:48:58 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

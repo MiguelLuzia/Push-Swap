@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   rotate_utils.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 18:15:07 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/26 10:42:35 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:52:42 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

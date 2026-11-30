@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstdelone.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dboryey <dboryey@student.42lisboa.com>     +#+  +:+       +#+        */
+/*   By: mitavare <mitavare@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 13:04:09 by dboryey           #+#    #+#             */
-/*   Updated: 2026/11/05 13:56:32 by dboryey          ###   ########.fr       */
+/*   Updated: 2026/11/30 10:49:18 by mitavare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
